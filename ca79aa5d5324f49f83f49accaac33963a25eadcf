@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a5a6109c_8434f5fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000092
+      },
+      "writtenOn": "2026-12-01T15:08:00Z",
+      "side": 1,
+      "message": "lgtm, no abi breakage on pineapple",
+      "revId": "ca79aa5d5324f49f83f49accaac33963a25eadcf",
+      "serverId": "3162e3d8-d894-470e-abd9-724f7b0effad"
+    }
+  ]
+}
